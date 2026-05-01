@@ -1,2 +1,3 @@
 # my-portfolio
-My IT student portfolio for ITMS subject
+Tongol, Jovin Jerard D.
+BSIT-2A
